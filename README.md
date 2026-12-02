@@ -56,7 +56,7 @@
 
 ### 方式一：烧现成固件
 
-从 [Releases](../../releases) 下载 `moink_merged.bin`（约 1 MB，已合并 bootloader + 分区表 + 固件），从 `0x0` 烧：
+从 [Releases](https://github.com/qwejun/moink-desktop/releases) 下载 `moink_merged.bin`（约 1 MB，已合并 bootloader + 分区表 + 固件），从 `0x0` 烧：
 
 ```bash
 pip install esptool
