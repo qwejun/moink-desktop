@@ -79,6 +79,10 @@ pio run -e moink                      # 编译
 pio run -e moink -t upload --upload-port COM6
 ```
 
+> `platformio.ini` 里锁定了 `toolchain-riscv32-esp@15.2.0`。ESP-IDF 6.1 的编译参数含 `-mtune=esp-base`，只有 GCC 15 认识这个 CPU 名；platform-espressif32 的默认主版本还是 14.2.0，用它编译会直接报 `cc1.exe: error: unknown cpu 'esp-base' for '-mtune'`。
+
+实测编译结果：RAM 18.9%（61,948 / 327,680 B），Flash 64.9%（935,798 / 1,441,792 B）。
+
 > `tools/pio_wrap.py` 是给挂了 MITM 代理的环境用的包装器（关证书校验 + 设读超时），正常网络不需要。
 
 ### 跑桌面端
