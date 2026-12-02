@@ -75,7 +75,7 @@ pio run -e moink                      # 编译
 pio run -e moink -t upload --upload-port COM6
 ```
 
-> `firmware/tools/pio_wrap.py` 是给挂了 MITM 代理的环境用的包装器（关证书校验 + 设读超时），正常网络不需要。
+> `tools/pio_wrap.py` 是给挂了 MITM 代理的环境用的包装器（关证书校验 + 设读超时），正常网络不需要。
 
 ### 跑桌面端
 
