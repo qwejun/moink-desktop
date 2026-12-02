@@ -1,0 +1,11 @@
+# 统一换行，避免 Windows 的 CRLF 污染源码
+* text=auto eol=lf
+
+# Windows 脚本必须保留 CRLF，否则 cmd 解析会出问题
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制
+*.bin binary
+*.jpg binary
+*.png binary

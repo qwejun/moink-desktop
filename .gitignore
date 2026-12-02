@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PlatformIO / 构建产物
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+*.bin.bak
+
+# 日志与临时文件
+*.log
+build.log
+build2.log
+
+# 本地调试产物
+test_src.png
+test_preview.png
+_*.png
+!docs/images/*.png
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
